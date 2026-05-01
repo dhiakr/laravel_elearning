@@ -1,0 +1,14 @@
+.qodo/
+
+# PHP dependencies and generated Laravel files
+vendor/
+node_modules/
+.env
+
+# Local runtime files
+*.log
+*.cache
+
+# OS/editor
+.DS_Store
+Thumbs.db
